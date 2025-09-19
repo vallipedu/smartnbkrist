@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NBKRIST SmartInterviews Enrollment System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>SmartInterviews Enrollment Management</h1>
+         <h2>NBKRIST - CSE Department</h2>
+        
+        <div class="search-section">
+            <input type="text" id="searchInput" placeholder="Enter Student ID or Name">
+            <button id="searchButton">Search</button>
+        </div>
+        <div id="statusMessage" class="status-message"></div>
+        <div class="roster-section">
+            <h2>Student Roster</h2>
+            <table id="studentRoster">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Section</th>
+                        <th>GPA</th>
+                        <th>Attendance %</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="rosterBody">
+                    </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
